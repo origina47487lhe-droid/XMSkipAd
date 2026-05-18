@@ -14,17 +14,6 @@ jobs:
     - name: Checkout code
       uses: actions/checkout@v4
 
-    - name: Setup Xcode 16
-      uses: apple-actions/setup-xcode@v3
-      with:
-        xcode-version: '16.2'
-
-    - name: Show Xcode SDK path
-      run: |
-        echo "SDK PATH: $(xcrun --show-sdk-path --sdk iphoneos)"
-        ls "$(xcrun --show-sdk-path --sdk iphoneos)/usr/include" 2>/dev/null | head -5
-      shell: bash
-
     - name: Compile XMSkipAd.dylib (pure Obj-C, no Theos needed)
       run: |
         set -e
