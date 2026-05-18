@@ -1,0 +1,10 @@
+Package: com.ximalaya.xmskipad
+Name: XMSkipAd
+Depends: mobilesubstrate
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: 喜马拉雅广告加速+自动点击+悬浮控制面板（支持TrollStore注入）
+Maintainer: XMSkipAd Dev
+Author: XMSkipAd Dev
+Section: Tweaks
+Silesource: 
